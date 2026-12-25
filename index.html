@@ -241,7 +241,6 @@ figcaption{margin-top:6px;color:var(--mut)}
 <li>Designed the system architecture: how perception, localization and control communicate on an NVIDIA Jetson, with a secure VPN link between the robot and a remote monitoring server. This stayed at the design stage.</li>
 <li>Reviewed the mechanical design. The battery was heavy enough to flex the base, so I checked it with a SolidWorks simulation of the chassis under the battery load, which showed a peak deflection of about 5 mm. I proposed strength bars and a better load distribution for the next iteration.</li>
 <li>Checked the steering geometry in CAD and found it was parallel steering, not Ackermann: lines perpendicular to the two steered wheels hit the rear axle line at different points. I proposed Ackermann geometry so the inner wheel turns sharper than the outer.</li>
-<li>Coordinated ROS2 development combining LiDAR and vision, and debugged actuator control and timing ahead of obstacle avoidance at up to 1.5 m/s.</li>
 <li>Wrote the onboarding process and technical documentation so new members could contribute across semesters.</li>
 </ul>
 <p class="stack m">ROS2, NVIDIA Jetson, LiDAR, SolidWorks Simulation, VPN design</p>
@@ -298,8 +297,8 @@ figcaption{margin-top:6px;color:var(--mut)}
 <div>
 <h2>Leadership</h2>
 <div class="row"><div class="m">Aug 2024 to present</div><div><h3>Robotics and Advanced Tech Society</h3><div class="m">Project Manager</div><p>Onboarded 20+ members and cut project ramp up time by about 50% with structured guidance on electronics and software. Coordinate multi level teams building autonomous prototypes.</p></div></div>
-<div class="row"><div class="m">Aug 2023 to Apr 2025</div><div><h3>Raider Aerospace Society</h3><div class="m">Systems Team Lead</div><p>Led electronics and software for an AIAA aircraft, including LoRa monitoring tools with under one second telemetry latency. Oversaw an autonomous drone released from 200 ft that landed within 5 m of target about 95% of the time.</p></div></div>
-<div class="row"><div class="m">Jan to Dec 2026</div><div><h3>Texas Tech Polo Club</h3><div class="m">Vice President and Captain</div><p>Negotiated a Mercedes Benz of Lubbock sponsorship that raised the club budget by about 56%. Diagnosed and repaired a 600 volt electrical system on a 10+ acre facility.</p></div></div>
+<div class="row"><div class="m">Aug 2023 to Apr 2025</div><div><h3>Raider Aerospace Society</h3><div class="m">Systems Team Lead</div><p>Led a 7+ member systems team within a 20+ member aircraft project, covering electronics and software for an AIAA aircraft, including LoRa monitoring tools with under one second telemetry latency. Oversaw an autonomous drone released from 200 ft that landed within 5 m of target about 95% of the time.</p></div></div>
+<div class="row"><div class="m">Jan to Dec 2026</div><div><h3>Texas Tech Polo Club</h3><div class="m">Vice President and Captain</div><p>Negotiated a Mercedes Benz of Lubbock sponsorship that raised the club budget by about 56%. Diagnosed and repaired a 240 volt electrical system on a 10+ acre facility.</p></div></div>
 </div>
 </section>
 
@@ -308,9 +307,11 @@ figcaption{margin-top:6px;color:var(--mut)}
 <div>
 <h2>Education and skills</h2>
 <div class="row"><div class="m">Education</div><div>Texas Tech University, BS in Computer Engineering, minor in Mathematics. Expected December 2027.</div></div>
-<div class="row"><div class="m">Programming</div><div>Python, C, C++, C#, Java, Linux, Bash, Git, Matlab</div></div>
-<div class="row"><div class="m">Robotics and embedded</div><div>ROS2, NVIDIA Jetson, Raspberry Pi, LiDAR, Arduino, SLAM, sensor fusion</div></div>
-<div class="row"><div class="m">Design and simulation</div><div>SolidWorks, Altium Designer, Unity 3D, Gazebo, CARLA, Blender</div></div>
+<div class="row"><div class="m">Programming and scripting</div><div>Python, Matlab, C and C++ (embedded), C#, Java, Bash, REST APIs (Flask), JSON</div></div>
+<div class="row"><div class="m">Embedded systems and controls</div><div>Arduino, firmware development, motor control, microcontrollers, ESCs, sensors, actuators, serial communication (I2C, UART, CAN, SPI), real time systems</div></div>
+<div class="row"><div class="m">Testing and validation</div><div>pytest, simulation based testing, hardware debugging, data logging, performance analysis, error analysis, sensor synchronization</div></div>
+<div class="row"><div class="m">Systems and development tools</div><div>Linux, Git, GitHub, ROS2, NVIDIA Jetson, Raspberry Pi, multithreading, hardware and software integration, multimeter, oscilloscopes, soldering, SIL and HIL</div></div>
+<div class="row"><div class="m">Simulation and design</div><div>Unity 3D, SolidWorks, Autodesk Inventor, Altium PCB Designer, Gazebo, CARLA, Blender</div></div>
 <div class="row"><div class="m">AI and perception</div><div>CNN, TensorFlow, PyTorch, YOLO, transfer learning, object detection, MediaPipe</div></div>
 </div>
 </section>
@@ -391,6 +392,5 @@ document.querySelectorAll('.hd').forEach(b=>b.addEventListener('click',()=>{
  go();addEventListener('hashchange',go);
 })();
 </script>
-<script data-goatcounter="https://botenstein.goatcounter.com/count"async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
